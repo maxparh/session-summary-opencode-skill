@@ -1,0 +1,14 @@
+# Session exports produced while running the skill
+*.json
+!references/*.md
+!SKILL.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local caches
+node_modules/
+.cache/
